@@ -6,9 +6,9 @@ I'm passionate about building reliable software, solving complex problems, and d
 
 ## About Me
 
-- 🎓 Computer Science student
+- 🎓 Computer Science graduate
 - 💻 Interested in software engineering, backend development, and data engineering
-- 🌱 Currently focused on strengthening my knowledge of system design, cloud computing, and scalable applications
+- 🌱 Currently focused on strengthening my knowledge of system design, data engineering, and scalable applications
 - 🤝 Open to collaboration, learning opportunities, and engineering projects
 
 ## Technical Skills
@@ -54,5 +54,7 @@ I'm passionate about building reliable software, solving complex problems, and d
 I'm always interested in connecting with other developers, exchanging ideas, and collaborating on meaningful projects.
 
 <!-- Add your LinkedIn URL here when ready: [LinkedIn](YOUR_LINKEDIN_URL) -->
+[LinkIn] (https://www.linkedin.com/in/steeve-toussaint/)
+[Email] (steeve.robert.toussaint@gmail.com)
 
 [Explore my repositories](https://github.com/steevet?tab=repositories)
