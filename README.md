@@ -1,6 +1,6 @@
 # Hi, I'm Steeve Toussaint 👋
 
-**Computer Science Student | Software Engineering | Data Engineering**
+**Computer Science Graduate | Software Engineering | Data Engineering**
 
 I'm passionate about building reliable software, solving complex problems, and developing data-driven solutions. I enjoy exploring new technologies and applying computer science fundamentals to practical, real-world projects.
 
