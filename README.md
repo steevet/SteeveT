@@ -37,9 +37,9 @@ I'm passionate about building reliable software, solving complex problems, and d
 
 | Project | Description |
 | --- | --- |
-| [Warehouse Management](https://github.com/steevet/Warehouse-Management) | A project focused on warehouse and inventory management. |
-| [Workout Tracker](https://github.com/steevet/Workout-Tracker) | An application focused on tracking workouts. |
+| [Watch Expense](https://github.com/steevet/watch-expense) | A personal finance dashboard for tracking expenses, monitoring category budgets, logging income and planning savings goals. |
 | [Manga App](https://github.com/steevet/MangaApp) | A manga-focused application project. |
+| [Warehouse Management](https://github.com/steevet/Warehouse-Management) | A project focused on warehouse and inventory management. |
 | [Bank Management System](https://github.com/steevet/BankManagement1) | A programming project exploring banking management. |
 
 ## Engineering Interests
